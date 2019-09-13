@@ -5,10 +5,11 @@
 === SMB1-Protokoll für Windows 10 installieren
 
 Ab Windows 10 Version 1709 wird das für den Zugriff auf den Speicher (NAS) der FRITZ!Box benötigte Netzwerkprotokoll SMB1 nicht mehr standardmäßig installiert. Stellen Sie daher sicher, dass die SMB1-Unterstützung auf Ihrem Windows 10-Computer installiert ist:
-.Tragen Sie im Suchfeld der Windows-Taskleiste sys ein und wählen Sie dann "Systemsteuerung" aus.
-.Wählen Sie rechts oben unter "Anzeige" den Eintrag "Kategorie" ().
-.Klicken Sie auf "Programme" und dann auf "Programme und Features".
-.Klicken Sie auf "Windows-Features aktivieren oder deaktivieren".
-.Aktivieren Sie im Fenster "Windows-Features" die Option "Unterstützung für die SMB 1.0/CIFS-Dateifreigabe" und klicken Sie auf "OK".
-.Klicken Sie zum Abschluss der Installation auf "Jetzt neu starten".
+
+. Tragen Sie im Suchfeld der Windows-Taskleiste sys ein und wählen Sie dann "Systemsteuerung" aus.
+. Wählen Sie rechts oben unter "Anzeige" den Eintrag "Kategorie" ().
+. Klicken Sie auf "Programme" und dann auf "Programme und Features".
+. Klicken Sie auf "Windows-Features aktivieren oder deaktivieren".
+. Aktivieren Sie im Fenster "Windows-Features" die Option "Unterstützung für die SMB 1.0/CIFS-Dateifreigabe" und klicken Sie auf "OK".
+. Klicken Sie zum Abschluss der Installation auf "Jetzt neu starten".
 
